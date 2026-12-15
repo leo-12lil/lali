@@ -307,16 +307,16 @@ button{font:inherit;color:inherit}
 #jstars i{position:absolute;width:3px;height:3px;background:#fff;border-radius:50%;animation:jtw 1.8s ease-in-out infinite alternate}
 @keyframes jtw{to{opacity:.15}}
 .jback{position:absolute;left:12px;top:12px;z-index:7;padding:6px 12px;min-height:40px;font-size:14px}
-.jtitle{font:700 clamp(26px,8vw,40px)/1.05 Fredoka,sans-serif;margin:0;position:relative;z-index:3;color:#ffc23d;text-shadow:0 3px 0 #a0236a}
+.jtitle{font:700 clamp(22px,6.6vw,40px)/1.05 Fredoka,sans-serif;margin:0;white-space:nowrap;position:relative;z-index:3;color:#ffc23d;text-shadow:0 3px 0 #a0236a}
 .jsub{font:600 16px Fredoka,sans-serif;margin:6px 0 0;position:relative;z-index:3}
-.jpath{position:absolute;left:0;right:0;top:150px;bottom:130px;z-index:2}
+.jpath{position:absolute;left:0;right:0;top:195px;bottom:130px;z-index:2}
 .jpath svg{position:absolute;inset:0;width:100%;height:100%}
 .lan{position:absolute;transform:translate(-50%,-50%);width:56px;height:56px;border-radius:50%;border:3px solid #ffffff55;background:#ffffff18;font-size:25px;cursor:pointer;z-index:3;transition:background .3s,box-shadow .3s;padding:0}
 .lan.lit{background:#ffc23d;border-color:#fff;box-shadow:0 0 0 6px #ffc23d44,0 0 34px #ffc23d}
 .lan.next{animation:lpulse 1s ease-in-out infinite;border-color:#ffc23d}
 #jav svg{height:113px!important;width:66px}
 @keyframes lpulse{50%{transform:translate(-50%,-50%) scale(1.18)}}
-#jav{position:absolute;width:66px;height:113px;transform:translate(-50%,calc(-100% - 20px));transition:left .8s ease,top .8s ease;z-index:4;pointer-events:none}
+#jav{position:absolute;width:66px;height:113px;transform:translate(-50%,-100%);transition:left .8s ease,top .8s ease;z-index:4;pointer-events:none}
 .mem{position:absolute;left:12px;right:12px;bottom:16px;z-index:5;background:#ffffffee;color:#3a1c2e;border-radius:20px;padding:12px 14px;font-weight:700;min-height:64px;font-size:16px}
 .mem b{display:block;font-family:Fredoka;color:#8a6bff;font-size:17px}
 #evbody{position:relative;z-index:3}
@@ -332,6 +332,27 @@ button{font:inherit;color:inherit}
 .fw{position:absolute;width:9px;height:9px;border-radius:50%;z-index:4;pointer-events:none;animation:fwx .9s ease-out forwards}
 @keyframes fwx{to{transform:translate(var(--dx),var(--dy)) scale(.3);opacity:0}}
 .ht{position:absolute;bottom:-40px;font-size:28px;z-index:2;pointer-events:none;animation:rise linear forwards}
+.ch .gown,.ch .bell{display:none}.ch.dressed .gown,.ch.dressed .bell{display:inline}.ch.dressed .coat,.ch.dressed .phone{display:none}.ch.dressed .sl{stroke:#62c7a3}
+.ch.e-disco .armL{transform:rotate(40deg)}.ch.e-disco .armR{animation:disR .7s steps(1) infinite}.ch.e-disco svg{animation:hop .35s ease-in-out infinite}
+@keyframes disR{0%{transform:rotate(-155deg)}50%{transform:rotate(-35deg)}}
+.ch.e-heart .armL{transform:rotate(168deg)}.ch.e-heart .armR{transform:rotate(-168deg)}.ch.e-heart svg{animation:tilt 1.2s ease-in-out infinite}
+.ch.e-dab .armL{transform:rotate(125deg)}.ch.e-dab .armR{transform:rotate(-75deg)}.ch.e-dab svg{transform:rotate(-10deg)}
+.ch.e-shimmy .armL{transform:rotate(40deg)}.ch.e-shimmy .armR{transform:rotate(-40deg)}.ch.e-shimmy svg{animation:shim .22s linear infinite}
+@keyframes shim{50%{transform:translateX(5px) rotate(2deg)}}
+.ch.e-twirl .armL{transform:rotate(150deg)}.ch.e-twirl .armR{transform:rotate(-150deg)}.ch.e-twirl svg{animation:etw 1s ease-in-out infinite}
+@keyframes etw{to{transform:rotateY(360deg)}}
+.ch.e-raise .armL{animation:jkL .4s ease-in-out infinite}.ch.e-raise .armR{animation:jkR .4s .2s ease-in-out infinite}.ch.e-raise svg{animation:dance .8s ease-in-out infinite}
+.ch.e-bigjump .armL{transform:rotate(150deg)}.ch.e-bigjump .armR{transform:rotate(-150deg)}.ch.e-bigjump svg{animation:bj .7s ease-in-out infinite}
+@keyframes bj{40%{transform:translateY(-26px) scale(1.05)}}
+.ch.e-kiss .armR{transform:rotate(-125deg)}.ch.e-kiss .eR{transform:scaleY(.12)}.ch.e-kiss svg{animation:tilt 1.4s ease-in-out infinite}
+.lan.pop{animation:lpop .5s ease}
+@keyframes lpop{40%{transform:translate(-50%,-50%) scale(1.5)}}
+#jline.glow{animation:jg .35s ease-in-out infinite alternate}
+@keyframes jg{to{stroke:#fff}}
+.jst.jflash::after{content:"";position:absolute;inset:0;background:#ffc23d44;pointer-events:none;z-index:6;animation:jfl .5s ease-out forwards}
+@keyframes jfl{to{opacity:0}}
+.shoot{position:absolute;width:90px;height:2px;border-radius:2px;background:linear-gradient(90deg,#fff,transparent);z-index:1;pointer-events:none;animation:shoot .9s ease-in forwards}
+@keyframes shoot{from{transform:rotate(-20deg)}to{transform:rotate(-20deg) translateX(-280px);opacity:0}}
 </style>
 <section class="screen" id="s-journey">
   <div class="jst" id="jst">
@@ -339,7 +360,7 @@ button{font:inherit;color:inherit}
     <button class="btn ghost back2 jback">← Map</button>
     <h2 class="jtitle">Layla’s Journey Night</h2>
     <p class="jsub" id="jcount">0 / 5 lanterns lit</p>
-    <div class="jpath"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><polyline points="18,88 76,70 26,50 74,30 50,10" fill="none" stroke="#ffffff55" stroke-width="3" stroke-dasharray="7 7" vector-effect="non-scaling-stroke"/><polyline id="jline" points="" fill="none" stroke="#ffc23d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg><div id="lans"></div><div id="jav"></div></div>
+    <div class="jpath"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><polyline points="20,92 78,72 24,52 76,34 50,16" fill="none" stroke="#ffffff55" stroke-width="3" stroke-dasharray="7 7" vector-effect="non-scaling-stroke"/><polyline id="jline" points="" fill="none" stroke="#ffc23d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg><div id="lans"></div><div id="jav"></div></div>
     <div class="mem" id="mem"></div>
   </div>
 </section>
@@ -433,15 +454,16 @@ function svg(){
   <path d="M50 92 L60 108 L70 92" fill="#efc2a6"/>
   <rect x="38" y="160" width="18" height="30" rx="4" fill="#141414"/><rect x="64" y="160" width="18" height="30" rx="4" fill="#141414"/>
   <ellipse cx="46" cy="193" rx="13" ry="6" fill="#fff" stroke="#ddd"/><ellipse cx="74" cy="193" rx="13" ry="6" fill="#fff" stroke="#ddd"/>
-  <path d="M28 96 Q40 90 52 92 L58 118 L56 162 L26 162 Q22 130 28 96Z" fill="#fff" stroke="#e6dff0" stroke-width="1.5"/>
-  <path d="M92 96 Q80 90 68 92 L62 118 L64 162 L94 162 Q98 130 92 96Z" fill="#fff" stroke="#e6dff0" stroke-width="1.5"/>
-  <path d="M51 92 L60 118 L69 92" stroke="url(#ly)" stroke-width="4" fill="none"/>
-  <rect x="53" y="118" width="14" height="17" rx="2" fill="#f3f3f7" stroke="#b9b3c8"/><rect x="56" y="122" width="8" height="5" fill="#c9b8ff"/>
-  <g class="armL"><path d="M28 100 Q16 120 22 146" stroke="#fff" stroke-width="13" fill="none" stroke-linecap="round"/>
+  <path class="gown" d="M30 95 Q60 85 90 95 L97 186 Q60 194 23 186Z" fill="#62c7a3"/><path class="gown" d="M50 88 Q60 94 70 88" stroke="#4fae8b" stroke-width="1.5" fill="none"/><path class="gown" d="M42 120 Q60 126 78 120" stroke="#55b894" stroke-width="1" fill="none"/>
+  <path class="coat" d="M28 96 Q40 90 52 92 L58 118 L56 162 L26 162 Q22 130 28 96Z" fill="#fff" stroke="#e6dff0" stroke-width="1.5"/>
+  <path class="coat" d="M92 96 Q80 90 68 92 L62 118 L64 162 L94 162 Q98 130 92 96Z" fill="#fff" stroke="#e6dff0" stroke-width="1.5"/>
+  <path class="coat" d="M51 92 L60 118 L69 92" stroke="url(#ly)" stroke-width="4" fill="none"/>
+  <rect class="coat" x="53" y="118" width="14" height="17" rx="2" fill="#f3f3f7" stroke="#b9b3c8"/><rect class="coat" x="56" y="122" width="8" height="5" fill="#c9b8ff"/>
+  <g class="armL"><path class="sl" d="M28 100 Q16 120 22 146" stroke="#fff" stroke-width="13" fill="none" stroke-linecap="round"/>
   <g class="vee"><path d="M21 152 L16 165 M23 152 L28 165" stroke="#efc2a6" stroke-width="3.4" stroke-linecap="round"/></g>
-  <circle cx="22" cy="150" r="6" fill="#efc2a6"/></g>
-  <g class="armR"><path d="M92 100 Q104 116 100 136" stroke="#fff" stroke-width="13" fill="none" stroke-linecap="round"/>
-  <circle cx="100" cy="140" r="6" fill="#efc2a6"/>
+  <path class="bell" d="M17 130 L9 148 L35 147 L27 129Z" fill="#62c7a3"/><rect class="bell" x="17" y="146" width="10" height="3.5" rx="1.5" fill="#e3b341"/><circle cx="22" cy="150" r="6" fill="#efc2a6"/></g>
+  <g class="armR"><path class="sl" d="M92 100 Q104 116 100 136" stroke="#fff" stroke-width="13" fill="none" stroke-linecap="round"/>
+  <path class="bell" d="M95 120 L87 138 L113 137 L105 119Z" fill="#62c7a3"/><circle cx="100" cy="140" r="6" fill="#efc2a6"/>
   <rect class="phone" x="94" y="128" width="14" height="22" rx="4" fill="#ff8fc0" transform="rotate(12 101 139)"/>
   <g class="zapper"><rect x="93" y="134" width="15" height="19" rx="5" fill="#8a6bff" stroke="#5b3fd0" stroke-width="1.5"/><rect x="90" y="138" width="4" height="9" rx="2" fill="#3fd6b0"/><rect x="107" y="138" width="4" height="9" rx="2" fill="#3fd6b0"/><circle cx="100.5" cy="140" r="2.6" fill="#ffc23d"/><rect x="95" y="152" width="11" height="3" rx="1.5" fill="#ffc23d"/><rect x="97" y="154" width="7" height="9" rx="2" fill="#ff5fa2"/><circle class="tip" cx="100.5" cy="166" r="3.8" fill="#fff"/></g>
   <circle cx="100" cy="140" r="6" fill="#efc2a6" class="hand2"/></g>
@@ -512,6 +534,14 @@ const LETTERS={
   'Every mechanism, every guideline, every 2am "wait WHY is that the answer" moment is in your head now. It doesn\'t disappear because of one exam day.',
   'It\'s going to show up on the ward, with your patients, in Part 2, in every consult you ever do. Your patients are getting a better doctor because of those three months.',
   'You also proved you can sit down and grind for three months straight. Do you know how rare that is? I\'m so proud of you.']},
+ resultsPass:{h:'I TOLD YOU SO 🏆',p:[
+  'WWWW!!! Dr. Layla, you PASSED. I told you a hundred times and you didn\'t believe me once. You are not allowed to say "I just got lucky." Luck doesn\'t sit through three months of question banks.',
+  'Every 2am "wait WHY" moment, every skipped brunch, every coffee: it all paid off. Part 1 is officially behind you.',
+  'Tonight: screaming, crying, dancing, the party dress, and food. So much food. I\'m so proud of you.']},
+ resultsNot:{h:'Still our Layla 💛',p:[
+  'You\'re still our Layla. One result doesn\'t get to decide who you are. It\'s one attempt, not a verdict on you as a doctor.',
+  'So many great doctors retake board exams. You know exactly what it looks like now, and everything you studied is still in there. Next round you walk in with a head start.',
+  'Tonight there\'s no studying, no question banks, no post-mortems. Just food, people who love you, and me saying it again: I\'m proud of you. I\'ll be right there for round 2.']},
  results:{h:'Whatever it says, read this first',p:[
   'If you passed: WWWW 🎉🏆 I TOLD YOU. I told you a hundred times. Screaming, crying, booking dinner. You are not allowed to say "I just got lucky."',
   'If you didn\'t: you\'re still our Layla 💛 It\'s one attempt, not a verdict on you as a doctor. So many great doctors retake board exams, and you\'ll walk into the next one knowing exactly what it looks like. I\'ll be there for that round too.']}
@@ -551,10 +581,10 @@ function win(l){
   setTimeout(()=>openLetter(l),900);
 }
 function openLetter(l){
-  const L=LETTERS[l.id];
+  const L=LETTERS[l.id==='results'&&done.res?(done.res==='pass'?'resultsPass':'resultsNot'):l.id];
   const lc=['#ff5fa2','#8a6bff','#1fbf98','#ff8a3d','#3fb6ff'][LEVELS.indexOf(l)];
   $('#letter').innerHTML=`<div class="letter" style="--lc:${lc}"><h2>${L.h}</h2><div class="lbl">${l.title}</div>${L.p.map(p=>`<p>${p}</p>`).join('')}<div class="sig">${SIG}</div></div>`;
-  $('#lav').innerHTML=ch('happy','bob');
+  $('#lav').innerHTML=ch('happy','bob'+(l.id==='results'&&done.res==='pass'?' dressed':''));
   const all=LEVELS.every(x=>done[x.id]);
   $('#tomap').textContent=all?'Finish the quest →':'← Back to the map';
   show('s-letter');poser($('#lav'),true);
@@ -800,31 +830,66 @@ function results(l){
 }
 
 /* ---------- results day event ---------- */
-const JP=[[18,88],[76,70],[26,50],[74,30],[50,10]];
+const JP=[[20,92],[78,72],[24,52],[76,34],[50,16]];
 const JM=[['📖','Day 1','Opened the question bank. Bravely.'],['🌙','Week 3','2am: “wait, WHY is that the answer?”'],['☕','Month 2','Coffee count: classified. Questions done: a LOT.'],['🏥','Exam day','Walked in nervous and did it anyway.'],['✉️','Today','Results day. Look how far you came.']];
-const CHEERS=['Speech! Speech!','Dr. Layla!!','Look at her go','Best night ever','So proud of you','Main character!'];
+const JB=['DAY 1 UNLOCKED!','2AM SURVIVOR!','COFFEE LV MAX!','EXAM BEATEN!','RESULTS DAY!'];
+const JQ=['Day 1 me was SO scared','2am me deserves an award','Coffee was my co-pilot','I walked in. I DID it.','Okay… here we go!'];
+const EM=['e-disco','e-heart','e-dab','e-shimmy','e-twirl','e-raise','e-bigjump','e-kiss'];
+const QP=['Is this… for ME?','Three months for this moment','Who planned this??','I’m not crying, you’re crying','Look at all my lanterns!','Okay but the music is good','Let me dance first','Nobody say “Q47” tonight'];
+const QW=['WWWW!!!','Dr. Layla. OFFICIALLY.','Arab Board who?','Part 1: DEFEATED','Somebody call my mom!','I studied for THIS','The dance floor is mine','Party dress: activated','Main character confirmed','Told you I’d be fine (I didn’t)'];
+const QN=['Still me. Still Dr. Layla.','Round 2 era loading…','One exam ≠ me','Plot twist, not the ending','I’m proud of me anyway','Still dancing though','Next time it’s mine','Hug break? Hug break.'];
 let evIds=[];
 function evStop(){evIds.forEach(clearInterval);evIds=[];partyOn=false;$('#evst').classList.remove('soft');$('#evst').onpointerdown=null}
+function evPoser(el,Q){
+  if(posers.has(el))clearInterval(posers.get(el));
+  let i=Math.floor(Math.random()*EM.length);
+  const go=talk=>{const c=el.querySelector('.ch');if(!c)return;c.classList.remove(...EM,...PC);void c.offsetWidth;c.classList.add(EM[i%EM.length]);c.dataset.mood='happy';if(talk)say(el,pick(Q),1700)};
+  go(false);
+  posers.set(el,setInterval(()=>{if(el.offsetParent){i++;go(Math.random()<.75)}},2400));
+  el.onclick=()=>{ensure();music();sfx.jump();i++;go(true);act(el,'jump')};
+}
+function jPlace(J,i){const x=JP[i][0],y=JP[i][1];J.style.left='calc('+x+'% '+(x<50?'+ 50px':'- 50px')+')';J.style.top='calc('+y+'% + 28px)'}
+function shoot(S){const e=document.createElement('div');e.className='shoot';e.style.left=(45+Math.random()*50)+'%';e.style.top=(4+Math.random()*22)+'%';S.appendChild(e);setTimeout(()=>e.remove(),950)}
 function journey(l){
   stopGame();show('s-journey');ensure();music();
+  const S=$('#jst');
   const st=$('#jstars');if(!st.children.length){for(let i=0;i<45;i++){const e=document.createElement('i');e.style.left=Math.random()*100+'%';e.style.top=Math.random()*100+'%';e.style.animationDelay=Math.random()*2+'s';st.appendChild(e)}}
   const J=$('#jav');J.innerHTML=ch('happy','bob');J.style.left='50%';J.style.top='100%';
-  let k=0;
-  $('#jline').setAttribute('points','');
+  const C=J.querySelector('.ch');
+  let k=0,busy=false;
+  $('#jline').setAttribute('points','');$('#jline').classList.remove('glow');
   $('#lans').innerHTML=JM.map((m,i)=>'<button class="lan'+(i===0?' next':'')+'" data-i="'+i+'" style="left:'+JP[i][0]+'%;top:'+JP[i][1]+'%" aria-label="'+m[1]+'">'+m[0]+'</button>').join('');
   $('#mem').innerHTML='<b>Results day is a special event</b>Tap the glowing lantern to walk the road that got you here.';
   $('#jcount').textContent='0 / 5 lanterns lit';
-  setTimeout(()=>say(J,'Where are we going?',1600),500);
+  setTimeout(()=>say(J,'Where are we going?!',1600),500);
+  const sky=setInterval(()=>{if(S.offsetParent)shoot(S);else clearInterval(sky)},1800);
   $('#lans').onclick=e=>{const b=e.target.closest('.lan');if(!b)return;const i=+b.dataset.i;
     if(i<k){sfx.click();$('#mem').innerHTML='<b>'+JM[i][1]+'</b>'+JM[i][2];return}
-    if(i>k){sfx.no();say(J,'One at a time!',1100);return}
-    b.classList.remove('next');b.classList.add('lit');sfx.orb();
-    J.style.left=JP[i][0]+'%';J.style.top=JP[i][1]+'%';
+    if(i>k||busy){if(!busy){sfx.no();say(J,'One at a time!',1100)}return}
+    busy=true;b.classList.remove('next');b.classList.add('lit','pop');sfx.orb();
+    C.classList.remove(...EM,...PC,'bob');C.classList.add('walk');jPlace(J,i);
     $('#jline').setAttribute('points',JP.slice(0,i+1).map(p=>p[0]+','+p[1]).join(' '));
     $('#mem').innerHTML='<b>'+JM[i][1]+'</b>'+JM[i][2];
     k++;$('#jcount').textContent=k+' / 5 lanterns lit';
-    if(k<5){$('#lans').children[k].classList.add('next');setTimeout(()=>act(J,'jump'),850)}
-    else{$('#lans').onclick=null;setTimeout(()=>{sfx.lvl();say(J,'Wait… is that music?',1800)},900);setTimeout(()=>evScene(l),2900)}
+    setTimeout(()=>{
+      C.classList.remove('walk');C.classList.add(EM[(i*3)%EM.length]);
+      const br=b.getBoundingClientRect(),sr=S.getBoundingClientRect();
+      fwBurst(S,br.left-sr.left+28,br.top-sr.top+28);sfx.lvl();shoot(S);shoot(S);
+      const lu=document.createElement('div');lu.className='lvlup';lu.textContent=JB[i];S.appendChild(lu);setTimeout(()=>lu.remove(),1100);
+      S.classList.remove('jflash');void S.offsetWidth;S.classList.add('jflash');
+      setTimeout(()=>say(J,JQ[i],1800),950);busy=false;
+      if(k<5)$('#lans').children[k].classList.add('next');
+    },820);
+    if(k===5){$('#lans').onclick=null;
+      setTimeout(()=>{
+        [...$('#lans').children].forEach((x,j)=>setTimeout(()=>{x.classList.remove('pop');void x.offsetWidth;x.classList.add('pop');sfx.tick()},j*130));
+        $('#jline').classList.add('glow');confetti();
+        C.classList.remove(...EM);C.classList.add('e-bigjump');
+        const lu=document.createElement('div');lu.className='lvlup';lu.textContent='JOURNEY COMPLETE!';S.appendChild(lu);setTimeout(()=>lu.remove(),1100);
+        for(let q=0;q<5;q++)setTimeout(()=>{const r=S.getBoundingClientRect();fwBurst(S,Math.random()*r.width,40+Math.random()*r.height*.4)},q*220);
+      },2000);
+      setTimeout(()=>{sfx.lvl();say(J,'Wait… is that music?',1800)},3300);
+      setTimeout(()=>{clearInterval(sky);evScene(l)},5000)}
   };
 }
 function fwBurst(S,x,y){sfx.boom();const C=['#ff5fa2','#ffc23d','#3fd6b0','#3fb6ff','#ffffff','#ff8a3d','#8a6bff'];const c=C[Math.floor(Math.random()*C.length)];for(let i=0;i<16;i++){const e=document.createElement('div');e.className='fw';e.style.left=x+'px';e.style.top=y+'px';const a=i*Math.PI/8,d=45+Math.random()*40;e.style.setProperty('--dx',Math.cos(a)*d+'px');e.style.setProperty('--dy',Math.sin(a)*d+'px');e.style.background=i%2?c:'#fff';S.appendChild(e);setTimeout(()=>e.remove(),950)}}
@@ -832,10 +897,9 @@ function evScene(l){
   show('s-event');evStop();partyOn=true;ensure();music();stopGame=evStop;
   const S=$('#evst');S.querySelectorAll('.fw,.ht').forEach(e=>e.remove());
   $('#evbody').innerHTML='<p class="psub">Tonight’s event</p><h2 class="evh">'+'JOURNEY NIGHT'.split('').map((c,i)=>'<span style="animation-delay:'+(i*.06).toFixed(2)+'s">'+(c===' '?'&nbsp;':c)+'</span>').join('')+'</h2><p class="psub">Celebrating Dr. Layla and every step it took to get here</p><div class="guests">'+['🥳','👩‍⚕️','🎉','🧁','👨‍⚕️','💃'].map((g,i)=>'<span style="animation-delay:'+(i*.15).toFixed(2)+'s">'+g+'</span>').join('')+'</div><div id="eav"></div><div class="pmsg" id="emsg">Tap anywhere in the sky to set off fireworks for Layla<div class="small" style="margin-top:4px">fireworks: <b id="fwn">0</b> / 10</div></div>';
-  const E=()=>$('#eav');E().innerHTML=ch('happy','party');poser(E(),true);
+  const E=()=>$('#eav');E().innerHTML=ch('happy','party');evPoser(E(),QP);
   sfx.win();confetti();setTimeout(()=>say(E(),'A party… for my journey?!',1900),600);
-  evIds.push(setInterval(()=>{if(Math.random()<.6)say(E(),pick(CHEERS),1300)},3200));
-  let n=0,phase=0;
+    let n=0,phase=0;
   S.onpointerdown=e=>{if(e.target.closest('button,.pmsg'))return;const r=S.getBoundingClientRect();fwBurst(S,e.clientX-r.left,e.clientY-r.top);
     if(phase===0){n++;$('#fwn').textContent=n;if(n%3===0)act(E(),'jump');
       if(n>=10){phase=1;sfx.lvl();$('#emsg').innerHTML='The whole room just went quiet. Everyone’s looking at you…<div class="actions" style="margin-top:10px"><button class="btn" id="envb">Open the results envelope ✉️</button></div>';
@@ -843,16 +907,16 @@ function evScene(l){
   function choice(){mood(E(),'wow');let t=0;const dr=setInterval(()=>{sfx.tick();if(++t>14)clearInterval(dr)},70);evIds.push(dr);
     $('#emsg').innerHTML='<b style="font-family:Fredoka;font-size:21px">Moment of truth. What did it say?</b><div class="actions" style="margin-top:10px"><button class="btn" id="cp">I PASSED 🏆</button><button class="btn alt" id="cn">Not this time</button></div>';
     $('#cp').onclick=passed;$('#cn').onclick=notyet}
-  function ending(html){$('#evbody').innerHTML=html;E().innerHTML=ch('happy','party');poser(E(),true);$('#eread').onclick=()=>{sfx.click();win(l)}}
+  function ending(html,cls,Q){$('#evbody').innerHTML=html;E().innerHTML=ch('happy',cls);evPoser(E(),Q);$('#eread').onclick=()=>{sfx.click();win(l)}}
   function passed(){
-    ending('<h2 class="ww">'+'WWWW'.split('').map((c,i)=>'<span style="animation-delay:'+(i*.12).toFixed(2)+'s">'+c+'</span>').join('')+'</h2><p class="psub" style="font-size:23px">DR. LAYLA. OFFICIALLY. 🏆</p><div id="eav"></div><div class="pmsg">I TOLD YOU. I told you a hundred times. Journey Night just turned into a victory party. Screaming, crying, dancing.<div class="actions" style="margin-top:10px"><button class="btn" id="eread">Read your letter</button></div></div>');
+    ending('<h2 class="ww">'+'WWWW'.split('').map((c,i)=>'<span style="animation-delay:'+(i*.12).toFixed(2)+'s">'+c+'</span>').join('')+'</h2><p class="psub" style="font-size:23px">DR. LAYLA. OFFICIALLY. 🏆</p><div id="eav"></div><div class="pmsg">I TOLD YOU. I told you a hundred times. Journey Night just turned into a victory party. Party dress: ON. Screaming, crying, dancing.<div class="actions" style="margin-top:10px"><button class="btn" id="eread">Read your letter</button></div></div>','party dressed',QW);done.res='pass';save();
     sfx.win();confetti();setTimeout(confetti,700);setTimeout(()=>{sfx.win();confetti()},1600);
     setTimeout(()=>say(E(),'WWWW!!!',2000),400);
     evIds.push(setInterval(()=>{const r=S.getBoundingClientRect();fwBurst(S,Math.random()*r.width,40+Math.random()*r.height*.45)},450));
   }
   function notyet(){
     S.classList.add('soft');
-    ending('<h2 class="evh still">Still our Layla 💛</h2><p class="psub">The party doesn’t stop. It was never about a number.</p><div id="eav"></div><div class="pmsg">One attempt is not a verdict. You’re still the doctor who put in three months of 2am grinding, and everyone in this room is here for <i>you</i>. Next round, we’re right beside you.<div class="actions" style="margin-top:10px"><button class="btn" id="eread">Read your letter</button></div></div>');
+    ending('<h2 class="evh still">Still our Layla 💛</h2><p class="psub">The party doesn’t stop. It was never about a number.</p><div id="eav"></div><div class="pmsg">One attempt is not a verdict. You’re still the doctor who put in three months of 2am grinding, and everyone in this room is here for <i>you</i>. Next round, we’re right beside you.<div class="actions" style="margin-top:10px"><button class="btn" id="eread">Read your letter</button></div></div>','party',QN);done.res='not';save();
     sfx.ok();setTimeout(()=>say(E(),'Still me. Still Dr. Layla.',2200),500);
     evIds.push(setInterval(()=>{const h=document.createElement('div');h.className='ht';h.textContent=['💛','💗','💜','🤍','✨'][Math.floor(Math.random()*5)];h.style.left=Math.random()*92+'%';h.style.animationDuration=(5+Math.random()*3)+'s';S.appendChild(h);setTimeout(()=>h.remove(),8000)},300));
   }
